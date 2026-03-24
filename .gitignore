@@ -1,0 +1,5 @@
+evaluation/outputs/
+__pycache__/
+.nfs*
+.ipynb_checkpoints/
+*.egg*
